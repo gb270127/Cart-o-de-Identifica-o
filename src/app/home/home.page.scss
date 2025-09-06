@@ -1,0 +1,23 @@
+.id-card {
+  text-align: center;
+  padding: 20px;
+}
+
+.profile-pic {
+  margin: 0 auto 15px;
+  width: 120px;
+  height: 120px;
+  border: 3px solid var(--ion-color-primary);
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.name {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.class-code {
+  color: var(--ion-color-medium);
+}
